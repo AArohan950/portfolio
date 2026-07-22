@@ -15,7 +15,7 @@ export const ContactTerminal: React.FC = () => {
   ];
 
   useEffect(() => {
-    let timeout: NodeJS.Timeout;
+    let timeout: ReturnType<typeof setTimeout>;
     
     if (phase === 0) {
       if (text.length < fullText.length) {

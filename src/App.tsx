@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import { useEffect } from 'react';
 import Lenis from '@studio-freight/lenis';
 import { Canvas } from '@react-three/fiber';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
